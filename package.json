@@ -1,0 +1,11 @@
+{
+  "name": "duran-duran-tp2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "json-server --watch db/db.json --static public --port 3000"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}

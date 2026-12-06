@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duran Duran - Discografia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <div class="faixa-topo">Edição especial &bull; Duran Duran &bull; 1978&ndash;hoje</div>
+
+  <header class="topo-pagina">
+    <a class="navbar-brand brand logo-revista" href="#home">Duran Duran</a>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-light menu-revista" aria-label="Menu principal">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+        aria-controls="menuNav" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto" id="menu-principal">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#discografia">Discografia</a></li>
+            <li class="nav-item"><a class="nav-link" href="#grafico">Gráfico</a></li>
+            <li class="nav-item"><a class="nav-link" href="#autora">Autora</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="conteudo-principal">
+
+    <section class="hero-banner" id="home">
+      <div id="carrossel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner" id="carrossel-itens"></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrossel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrossel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Próximo</span>
+        </button>
+      </div>
+    </section>
+
+        <div class="ticker" aria-hidden="true">
+      <div class="ticker-trilho">
+        <div class="ticker-grupo"><span>Girls on Film</span><span>Hungry Like the Wolf</span><span>Rio</span><span>Save a Prayer</span><span>The Reflex</span><span>Planet Earth</span><span>Union of the Snake</span><span>New Moon on Monday</span><span>My Own Way</span><span>Careless Memories</span><span>Wild Boys</span><span>A View to a Kill</span><span>Ordinary World</span></div>
+        <div class="ticker-grupo"><span>Girls on Film</span><span>Hungry Like the Wolf</span><span>Rio</span><span>Save a Prayer</span><span>The Reflex</span><span>Planet Earth</span><span>Union of the Snake</span><span>New Moon on Monday</span><span>My Own Way</span><span>Careless Memories</span><span>Wild Boys</span><span>A View to a Kill</span><span>Ordinary World</span></div>
+      </div>
+    </div>
+
+    <section class="secao-discos py-5" id="discografia">
+      <div class="container">
+        <p class="kicker">A coleção completa</p>
+        <h2 class="titulo-secao">Discografia</h2>
+        <!-- Os cards são criados pelo JavaScript (app.js) -->
+        <input type="search" class="form-control mb-4" id="pesquisa" placeholder="Pesquisar álbum..." aria-label="Pesquisar álbum">
+        <div class="row g-4" id="lista-albuns"></div>
+      </div>
+    </section>
+
+    <section class="secao-grafico py-5" id="grafico">
+      <div class="container">
+        <p class="kicker">Singles por álbum</p>
+        <h2 class="titulo-secao">Os números</h2>
+        <div class="caixa-grafico">
+          <canvas id="grafico-singles" aria-label="Gráfico de singles por álbum" role="img"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-autora py-5" id="autora">
+      <div class="container">
+        <p class="kicker">Expediente</p>
+        <h2 class="titulo-secao">Sobre a autora</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <article class="card card-autora">
+              <div class="card-body d-flex flex-column flex-md-row align-items-center gap-4 p-4">
+                <div class="avatar-autora" aria-hidden="true">CG</div>
+                <div>
+                  <h3 class="h4">Cibele Batista Gomes</h3>
+                  <p class="mb-1"><strong>Curso:</strong> Sistemas de Informação - PUC Minas, campus Barreiro</p>
+                  <p class="mb-1"><strong>Turma:</strong> 1º período</p>
+                  <p>Sou estudante de Sistemas de Informação na PUC Minas, interessada em tecnologia, desenvolvimento de software e inovação. Busco constantemente ampliar meus conhecimentos e desenvolver habilidades que conectem a tecnologia à resolução de problemas reais.</p>
+                  <ul class="list-inline mb-0 redes-autora">
+                    <li class="list-inline-item"><a href="https://github.com/cibelebgms" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li class="list-inline-item"><a href="https://www.linkedin.com/in/cibele-batista-gomes-2161aa339/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li class="list-inline-item"><a href="https://www.instagram.com/belly_gms/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-contato py-5" id="contato">
+      <div class="container">
+        <p class="kicker">Cartas à redação</p>
+        <h2 class="titulo-secao">Fale com a redação</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form class="box-form">
+              <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu nome">
+              </div>
+              <div class="mb-3">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" id="mensagem" name="mensagem" rows="4" placeholder="Sua mensagem"></textarea>
+              </div>
+              <button type="submit" class="btn btn-enviar">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape text-center">
+    <div class="rodape-logo" aria-hidden="true">Duran Duran</div>
+    <p>Siga nas redes sociais</p>
+    <ul class="links-sociais list-inline mb-0">
+      <li class="list-inline-item"><a href="https://www.instagram.com/duranduran" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      <li class="list-inline-item"><a href="https://open.spotify.com/intl-pt/artist/0lZoBs4Pzo7R89JM9lxwoT?si=_wm3N8J0RGqE35cmJasmbA" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+      <li class="list-inline-item"><a href="https://www.youtube.com/@duranduran" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+    </ul>
+    <p class="rodape-final mb-0">&copy; Duran Duran &mdash; Discografia &bull; Cibele Batista Gomes</p>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+  // Só aparência do gráfico (cores para o fundo preto)
+  if (window.Chart) {
+    Chart.defaults.color = "#F5F1EA";
+    Chart.defaults.borderColor = "rgba(245, 241, 234, 0.18)";
+    Chart.defaults.font.family = "Oswald, sans-serif";
+    Chart.defaults.font.size = 13;
+  }
+</script>
+<script src="assets/scripts/auth.js"></script>
+<script src="assets/scripts/app.js"></script>
+</body>
+</html>
